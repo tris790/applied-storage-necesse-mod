@@ -1,0 +1,9 @@
+.gradle/
+.gradle-home/
+build/
+mods/
+run/
+steam_appid.txt
+local.properties
+*.log
+local.properties.example

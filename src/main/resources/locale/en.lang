@@ -1,0 +1,15 @@
+[item]
+storagedisk1000=Storage Disk (1K)
+storagedisk10000=Storage Disk (10K)
+storagediskmax=Storage Disk (Max)
+storagecable=Storage Cable
+storagebay=Storage Bay
+storageterminal=Storage Terminal
+
+[object]
+storagecable=Storage Cable
+storagebay=Storage Bay
+storageterminal=Storage Terminal
+
+[itemtooltip]
+material=Material
